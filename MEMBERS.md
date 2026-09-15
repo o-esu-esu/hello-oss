@@ -13,3 +13,4 @@ Format: `- **Name** ([@github-handle](https://github.com/github-handle)) - one l
 - **Niharika Singh** ([@niharikasingh29n](https://github.com/niharikasingh29n)) - session 01, first PR merged
 - **Parth Tiwari** ([@tiwariparth06](https://github.com/tiwariparth06)) - session 01, first PR merged
 - **Palak Giri** ([@p4lak7](https://github.com/p4lak7)) - session 01, first PR merged
+- **Stephen Ada** ([@stephenjamesada](https://github.com/stephenjamesada)) - add my name to members list
