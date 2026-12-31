@@ -7,7 +7,7 @@ Format: `- **Name** ([@github-handle](https://github.com/github-handle)) - one l
 ---
 
 - **Himanshu Verma** ([@bitflicker64](https://github.com/bitflicker64)) - started ö-esu-esu so nobody has to figure out open source alone
-- **Ananya Nandini** ([@akglitch47](https://github.com/akglitch47)) - session 01, first PR merged
+- **Ananyanandinii** ([@Ananyanandinii](https://github.com/Ananyanandinii)) - session 01, first PR merged
 - **Mohammad Tanzeel** ([@mohammadtanzeel](https://github.com/mohammadtanzeel)) - session 01, first PR merged
 - **Ishtaa Arora** ([@iamishtaaarora-sketch](https://github.com/iamishtaaarora-sketch)) - session 01, first PR merged
 - **Niharika Singh** ([@niharikasingh29n](https://github.com/niharikasingh29n)) - session 01, first PR merged
